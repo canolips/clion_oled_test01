@@ -1,0 +1,37 @@
+﻿# CubeMX/STM32 编译文件
+*.o
+*.elf
+*.hex
+*.bin
+*.map
+*.axf
+*.lst
+*.dep
+*.d
+*.su
+*.io
+build/
+Debug/
+Release/
+.mxproject
+.settings/
+
+# IDE 配置
+.vscode/*
+!.vscode/tasks.json
+!.vscode/launch.json
+*.uvguix.*
+*.uvoptx
+
+# 临时文件
+*.tmp
+*.bak
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# CLion 配置
+.idea/
+*.iml
